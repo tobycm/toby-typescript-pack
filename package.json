@@ -2,31 +2,25 @@
   "name": "toby-typescript-pack",
   "displayName": "Toby TypeScript Pack",
   "description": "Toby Cm's TypeScript Extensions",
-  "version": "1.1.0",
+  "version": "2.0.0",
   "publisher": "tobycm",
   "repository": {
     "type": "git",
     "url": "https://github.com/tobycm/toby-typescript-pack"
   },
   "engines": {
-    "vscode": "^1.81.0"
+    "vscode": "^1.91.0"
   },
   "categories": [
     "Extension Packs"
   ],
   "extensionPack": [
-    "chamboug.js-auto-backticks",
-    "christian-kohler.npm-intellisense",
-    "christian-kohler.path-intellisense",
-    "cmstead.js-codeformer",
-    "dbaeumer.vscode-eslint",
     "esbenp.prettier-vscode",
-    "GregorBiswanger.json2ts",
+    "meganrogge.template-string-converter",
     "MylesMurphy.prettify-ts",
+    "oxc.oxc-vscode",
     "plibither8.remove-comments",
-    "pmneo.tsimporter",
-    "steoates.autoimport",
-    "stringham.move-ts",
-    "wix.vscode-import-cost"
+    "quicktype.quicktype",
+    "yoavbls.pretty-ts-errors"
   ]
 }
